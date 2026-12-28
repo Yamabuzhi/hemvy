@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.hemvy/
+config.json
+sessions.json
+setup-code.json
+*.tgz
